@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Learning Blogs</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f2fa;
+            color: #29243a;
+            line-height: 1.7;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: #55318b;
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #666;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .blog-card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .day {
+            color: #8055bd;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .blog-card h2 {
+            color: #55318b;
+            font-size: 21px;
+            margin: 12px 0;
+        }
+
+        .blog-card p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .blog-card a {
+            display: inline-block;
+            text-decoration: none;
+            background: #6842a6;
+            color: white;
+            padding: 9px 17px;
+            border-radius: 7px;
+        }
+
+        .blog-card a:hover {
+            background: #4c2c7d;
+        }
+
+        .back-home {
+            display: inline-block;
+            margin-bottom: 25px;
+            color: #6842a6;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 45px;
+            color: #777;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <a href="index.html" class="back-home">← Back to Home</a>
+
+        <div class="header">
+
+            <h1>My Learning Blogs</h1>
+
+            <p>
+                My four-day Value Added Course learning journey
+                exploring Artificial Intelligence and Automation.
+            </p>
+
+        </div>
+
+        <div class="blog-grid">
+
+            <div class="blog-card">
+
+                <span class="day">DAY 01</span>
+
+                <h2>Exploring Artificial Intelligence</h2>
+
+                <p>
+                    Introduction to AI, ML, DL, Computer Vision,
+                    Transformer Architecture, Agentic AI and RAG.
+                </p>
+
+                <a href="blogs/day1.html">Read Blog →</a>
+
+            </div>
+
+            <div class="blog-card">
+
+                <span class="day">DAY 02</span>
+
+                <h2>RAG Agents & Workflow Automation</h2>
+
+                <p>
+                    Exploring RAG, n8n workflows, Smart Event
+                    Coordinator planning and teamwork.
+                </p>
+
+                <a href="blogs/day2.html">Read Blog →</a>
+
+            </div>
+
+            <div class="blog-card">
+
+                <span class="day">DAY 03</span>
+
+                <h2>MCP & Advanced RAG Workflows</h2>
+
+                <p>
+                    Exploring MCP, GitHub, Student Research Agent,
+                    RAG Retrieval Agent and Agentic RAG workflows.
+                </p>
+
+                <a href="blogs/day3.html">Read Blog →</a>
+
+            </div>
+
+            <div class="blog-card">
+
+                <span class="day">DAY 04</span>
+
+                <h2>MCP Servers & Multi-Agent Systems</h2>
+
+                <p>
+                    Calculator MCP Server, OpenClaw, Promptfoo
+                    and the Multi-Agent Event Management assignment.
+                </p>
+
+                <a href="blogs/day4.html">Read Blog →</a>
+
+            </div>
+
+        </div>
+
+        <footer>
+            <p>My Learning Journey | Value Added Course</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
